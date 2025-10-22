@@ -1,0 +1,29 @@
+JavaScript basics				
+		Syntax		
+		Variables		
+		Data Types		
+		Running Javascript code		
+		Debugging Javascript code		
+		Comments		
+		Variables		
+		Data Types		
+		Creating and Using Strings		
+		Using Boolean Values		
+		Storing Numeric Values		
+		Undersyanding null and Undefined		
+		Javascript Objects		
+		Working with Dates		
+DataType Conversion				
+	Type Conversion			
+	JSON			
+	Formatting Numbers			
+	Formatting Dates			
+Conditional Logic and Control Flow 
+	Understanding operators and conditionals				
+	Mathamatical operator				
+	Assignment operator				
+	Comparision operator				
+	Falsy values				
+	Conditional Logic				
+	Switch Statement				
+	User Input Validation		

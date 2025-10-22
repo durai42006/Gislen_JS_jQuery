@@ -1,0 +1,216 @@
+{
+  "employees": [
+    {
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "dept": "D001",
+      "joinDate": "2022-03-15",
+      "salary": "60000",
+      "id": "E001"
+    },
+    {
+      "id": "E002",
+      "name": "Bob Smith",
+      "email": "bob.smith@example.com",
+      "dept": "D002",
+      "joinDate": "2021-07-10",
+      "salary": "75000"
+    },
+    {
+      "id": "E003",
+      "name": "Charlie Brown",
+      "email": "charlie.brown@example.com",
+      "dept": "D003",
+      "joinDate": "2023-01-20",
+      "salary": "50000"
+    },
+    {
+      "id": "E004",
+      "name": "David Wilson",
+      "email": "david.wilson@example.com",
+      "dept": "D004",
+      "joinDate": "2020-12-01",
+      "salary": "90000"
+    },
+    {
+      "id": "E005",
+      "name": "Emma Davis",
+      "email": "emma.davis@example.com",
+      "dept": "D005",
+      "joinDate": "2024-02-18",
+      "salary": "65000"
+    },
+    {
+      "id": "E006",
+      "name": "Frank Miller",
+      "email": "frank.miller@example.com",
+      "dept": "D006",
+      "joinDate": "2019-05-22",
+      "salary": "80000"
+    },
+    {
+      "id": "E007",
+      "name": "Grace Lee",
+      "email": "grace.lee@example.com",
+      "dept": "D007",
+      "joinDate": "2025-01-05",
+      "salary": "55000"
+    },
+    {
+      "id": "E008",
+      "name": "Henry Clark",
+      "email": "henry.clark@example.com",
+      "dept": "D008",
+      "joinDate": "2023-08-14",
+      "salary": "72000"
+    },
+    {
+      "id": "E009",
+      "name": "Isabella Martin",
+      "email": "isabella.martin@example.com",
+      "dept": "D009",
+      "joinDate": "2024-06-30",
+      "salary": "48000"
+    },
+    {
+      "id": "E010",
+      "name": "Jack Turner",
+      "email": "jack.turner@example.com",
+      "dept": "D010",
+      "joinDate": "2022-09-11",
+      "salary": "88000"
+    },
+    {
+      "id": "E011",
+      "name": "Kelly Green",
+      "email": "kelly.green@example.com",
+      "dept": "D001",
+      "joinDate": "2021-04-17",
+      "salary": "62000"
+    },
+    {
+      "id": "E012",
+      "name": "Liam King",
+      "email": "liam.king@example.com",
+      "dept": "D002",
+      "joinDate": "2020-11-25",
+      "salary": "95000"
+    },
+    {
+      "id": "E013",
+      "name": "Mia Scott",
+      "email": "mia.scott@example.com",
+      "dept": "D003",
+      "joinDate": "2025-03-02",
+      "salary": "58000"
+    },
+    {
+      "id": "E014",
+      "name": "Noah Young",
+      "email": "noah.young@example.com",
+      "dept": "D004",
+      "joinDate": "2018-07-19",
+      "salary": "102000"
+    },
+    {
+      "id": "E015",
+      "name": "Olivia Hall",
+      "email": "olivia.hall@example.com",
+      "dept": "D005",
+      "joinDate": "2023-10-10",
+      "salary": "69000"
+    },
+    {
+      "id": "E016",
+      "name": "Paul Allen",
+      "email": "paul.allen@example.com",
+      "dept": "D006",
+      "joinDate": "2022-05-29",
+      "salary": "57000"
+    },
+    {
+      "id": "E017",
+      "name": "Quincy Adams",
+      "email": "quincy.adams@example.com",
+      "dept": "D007",
+      "joinDate": "2021-01-08",
+      "salary": "76000"
+    },
+    {
+      "id": "E018",
+      "name": "Rachel Baker",
+      "email": "rachel.baker@example.com",
+      "dept": "D008",
+      "joinDate": "2024-08-15",
+      "salary": "54000"
+    },
+    {
+      "id": "E019",
+      "name": "Samuel Wright",
+      "email": "samuel.wright@example.com",
+      "dept": "D009",
+      "joinDate": "2019-03-21",
+      "salary": "87000"
+    },
+    {
+      "id": "E020",
+      "name": "Tina Perez",
+      "email": "tina.perez@example.com",
+      "dept": "D010",
+      "joinDate": "2025-02-12",
+      "salary": "61000"
+    }
+  ],
+  "departments": [
+    {
+      "id": "D001",
+      "name": "Engineering",
+      "code": "ENG-01"
+    },
+    {
+      "id": "D002",
+      "name": "Information Technology",
+      "code": "IT-02"
+    },
+    {
+      "id": "D003",
+      "name": "Human Resources",
+      "code": "HR-03"
+    },
+    {
+      "id": "D004",
+      "name": "Finance",
+      "code": "FIN-04"
+    },
+    {
+      "id": "D005",
+      "name": "Marketing",
+      "code": "MKT-05"
+    },
+    {
+      "id": "D006",
+      "name": "Operations",
+      "code": "OPS-06"
+    },
+    {
+      "id": "D007",
+      "name": "Sales",
+      "code": "SAL-07"
+    },
+    {
+      "id": "D008",
+      "name": "Customer Support",
+      "code": "CSP-08"
+    },
+    {
+      "id": "D009",
+      "name": "Research & Development",
+      "code": "RND-09"
+    },
+    {
+      "id": "D010",
+      "name": "Administration",
+      "code": "ADM-10"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORM - Submission</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="form.js" defer></script>
+  </head>
+  <style>
+    .border-table {
+      border-collapse: collapse;
+      border: 2px solid black;
+    }
+    main {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+    }
+    form {
+      padding: 10%;
+      border-radius: 10px;
+      display: grid;
+      gap: 20px;
+      background-color: rgb(207, 206, 201);
+    }
+    #btn-div {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+    input,
+    #btn {
+      padding: 5%;
+      outline: none;
+      border-radius: 5px;
+    }
+    #btn {
+      background-color: rgb(50, 53, 53);
+      color: white;
+    }
+  </style>
+  <body>
+    <main>
+      <form name="user-details">
+        <input type="text" placeholder="Name" />
+        <input type="email" placeholder="email" />
+        <input type="password" placeholder="password" />
+        <div id="btn-div">
+          <button type="button" id="btn">Submit</button>
+        </div>
+      </form>
+      <div id="display"></div>
+      <button id="get-details" type="submit">Get all details</button>
+      <div id="output"></div>
+    </main>
+  </body>
+</html>

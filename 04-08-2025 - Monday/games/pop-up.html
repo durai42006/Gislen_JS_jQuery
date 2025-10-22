@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Popup Modal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Background overlay */
+    #overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 100vw;
+      background-color: rgba(0, 0, 0, 0.5); /* semi-transparent */
+      display: none;
+      z-index: 999;
+    }
+
+    /* Popup modal box */
+    #popup {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+      display: none;
+    }
+
+    #popup h3 {
+      margin-top: 0;
+    }
+
+    #popup button {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>This is main page content</h1>
+  <p>You should not interact with this when popup is active.</p>
+
+  <button onclick="showPopup()">Open Popup</button>
+
+  <!-- Overlay -->
+  <div id="overlay"></div>
+
+  <!-- Popup Box -->
+  <div id="popup">
+    <h3>Popup Message</h3>
+    <p>This is a popup box.</p>
+    <button onclick="hidePopup()">Close</button>
+  </div>
+
+  <script>
+    function showPopup() {
+      document.getElementById("popup").style.display = "block";
+      document.getElementById("overlay").style.display = "block";
+    }
+
+    function hidePopup() {
+      document.getElementById("popup").style.display = "none";
+      document.getElementById("overlay").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Typing Game</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      padding: 50px;
+    }
+    .key {
+      font-size: 60px;
+      color: blue;
+    }
+    .score {
+      font-size: 24px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Type the Shown Key!</h1>
+  <div class="key" id="currentKey">A</div>
+  <div class="score">
+    Score: <span id="score">0</span> |
+    High Score: <span id="highScore">0</span>
+  </div>
+  <div id="message" style="color: red; margin-top: 20px;"></div>
+
+  <script>
+    const keys = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+    let currentKey = '';
+    let score = 0;
+    let highScore = getCookie("highScore") || 0;
+
+    document.getElementById('highScore').textContent = highScore;
+
+    function getRandomKey() {
+      return keys[Math.floor(Math.random() * keys.length)];
+    }
+
+    function showNewKey() {
+      currentKey = getRandomKey();
+      document.getElementById('currentKey').textContent = currentKey;
+    }
+
+    function setCookie(name, value, days = 365) {
+      const expires = new Date(Date.now() + days * 864e5).toUTCString();
+      document.cookie = name + '=' + encodeURIComponent(value) + '; expires=' + expires + '; path=/';
+    }
+
+    function getCookie(name) {
+      return document.cookie.split('; ').reduce((r, v) => {
+        const parts = v.split('=');
+        return parts[0] === name ? decodeURIComponent(parts[1]) : r
+      }, '');
+    }
+
+    function resetGame() {
+      document.getElementById('message').textContent = "Wrong key! Game Over.";
+      score = 0;
+      document.getElementById('score').textContent = score;
+      showNewKey();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key.toUpperCase() === currentKey) {
+        score++;
+        document.getElementById('score').textContent = score;
+
+        if (score > highScore) {
+          highScore = score;
+          setCookie("highScore", highScore);
+          document.getElementById('highScore').textContent = highScore;
+        }
+
+        document.getElementById('message').textContent = '';
+        showNewKey();
+      } else {
+        resetGame();
+      }
+    });
+
+    // Start game
+    showNewKey();
+  </script>
+</body>
+</html>

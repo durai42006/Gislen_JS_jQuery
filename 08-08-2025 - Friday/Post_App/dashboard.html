@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      defer
+    ></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Header with nav links -->
+    <header>
+      <div class="navbar navbar-expand-lg bg-black text-white">
+        <div class="container-fluid g-5">
+          <h1 class="nav-brand">Gista</h1>
+          <button
+            class="navbar-toggler bg-white"
+            data-bs-toggle="collapse"
+            data-bs-target="#navitems"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navitems">
+            <ul class="navbar-nav ms-auto nav nav-tabs">
+              <li class="nav-item">
+                <a href="" class="nav-link active text-white bg-danger">Home</a>
+              </li>
+              <li class="nav-item">
+                <a href="" class="nav-link text-white">Signup</a>
+              </li>
+              <li class="nav-item">
+                <a href="" class="nav-link text-white">Login</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navbar -->
+    <div class="nav">
+      <h1>Welcome to dashboard</h1>
+      <button id="logoutBtn" type="button">Logout</button>
+    </div>
+
+    <!-- File upload -->
+    <div class="card w-50 mx-auto mt-5">
+      <div class="card-header">
+        <h1>Title</h1>
+      </div>
+      <div class="card-body">
+        <input type="file" accept="images/*" id="imgUpload" />
+        <button type="button" class="btn btn-danger" id="uploadBtn">
+          Upload
+        </button>
+      </div>
+    </div>
+
+    <!-- file download -->
+    <div class="card w-50 mx-auto mt-5">
+      <div class="card-header">
+        <img src="" alt="" class="img-fluid" id="imgArea" />
+      </div>
+      <div class="card-body">
+        <button class="btn btn-primary" id="viewBtn">View</button>
+      </div>
+    </div>
+
+    <div class="toast" id="successToast">
+      <div class="toast-header justify-content-end">
+        <button class="btn-close" id="toast-close"></button>
+      </div>
+      <div class="toast-body">
+        <p id="msg-area"></p>
+      </div>
+    </div>
+
+
+
+    <button
+      type="button"
+      class="btn btn-primary"
+      data-bs-toggle="modal"
+      data-bs-target="#myModal"
+    >
+      Open Modal
+    </button>
+    <div class="modal fade" id="myModal" tabindex="-1" data-bs-backdrop="static"
+      data-bs-keyboard="false">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1>Header</h1>
+          </div>
+          <div class="modal-body">
+            <p>Body content</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="card w-50 mx-auto mt-5">
+          <div class="card-header">
+            <img src="" alt="" class="img-fluid" id="imgArea" />
+          </div>
+          <div class="card-body">
+            <button class="btn btn-primary" id="viewBtn">View</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

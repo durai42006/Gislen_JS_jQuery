@@ -1,0 +1,154 @@
+
+.form-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: hsla(180, 57%, 75%, 0.619);
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 50%;
+    margin: 5% auto;
+    box-shadow: 0px 0px 5px black,0px 0px 5px black,0px 0px 5px black;
+}
+
+form{
+    display: grid;
+    gap: 20px;
+    padding: 10%;
+    border-left: 2px solid black;
+    width: 100%;
+}
+#form{
+    padding: 5%;
+}
+.div1{
+    padding: 5%;
+    width: 100%;
+}
+form input,form select,#submit{
+    padding: 10px;
+}
+
+
+.search{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+#display{
+    margin-top: 20px;
+}
+table{
+    width: 100%;
+}
+th{
+    background-color: lightblue;
+}
+
+table,th,td{
+    border:2px solid black;
+    border-collapse: collapse;
+}
+
+th,td{
+    padding: 20px;
+}
+
+.overlay{
+    display: none;
+    position: fixed;
+    top:0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(124, 124, 124, 0.856);
+    z-index: 999;
+}
+.popup{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: rgb(255, 255, 255);
+    border: 2px solid black;
+    box-shadow: 0px 0px 5px black,0px 0px 5px black,0px 0px 5px black;
+    color: red;
+    font-weight: bold;
+    padding: 5%;
+    border-radius: 10px;
+    z-index: 1000;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+}
+.popup p{
+    font-size: larger;
+}
+#btn-popup{
+    padding: 5px;
+}
+
+
+#form2{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: 5%;
+    border-radius: 10px;
+    z-index: 1000;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+}
+#form2{
+    gap: 20px;
+    padding: 5%;
+    border: 2px solid black;
+    box-shadow: 0px 0px 5px black,0px 0px 5px black,0px 0px 5px black;
+    width: 30%;
+    background-color: rgb(116, 116, 239);
+}
+#form2 input{
+    width: 100%;
+}
+#submit,#update,#cancel,#keep,#delete{
+    background-color: rgb(3, 28, 1);
+    border-radius: 8px;
+    padding: 10px;
+    color: white;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+#delete-container
+{
+    display: none;
+    justify-content: center;
+    background-color: rgb(255, 255, 255);
+    border: 2px solid black;
+    box-shadow: 0px 0px 5px black,0px 0px 5px black,0px 0px 5px black;
+    color: red;
+    font-weight: bold;
+    padding: 5%;
+    border-radius: 10px;
+    width: 20%;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 1000;
+    text-align: center;
+}
+
+#msg{
+    text-align: center;
+    margin: 5%;
+    color: red;
+}

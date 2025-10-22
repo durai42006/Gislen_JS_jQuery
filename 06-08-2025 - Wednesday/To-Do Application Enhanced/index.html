@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filter</title>
+    <!-- style source -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- script source -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="form-container">
+      <div class="div1">
+        <h1>To-Do Application</h1>
+        <ul>
+          <li>Add your task</li>
+          <li>View your task</li>
+          <li>Delete your task</li>
+        </ul>
+        <p>Mark the tasks on your priority</p>
+      </div>
+      
+      <form id="form">
+        <div>
+          <input
+            type="text"
+            id="title"
+            placeholder="title (min : 3 character)"
+          />
+        </div>
+        <div>
+          <input type="text" id="description" placeholder="description" />
+        </div>
+        <div>
+          <label for="priority">Priority : </label>
+          <select name="priority" id="priority">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3" selected>3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="isDone">isDone : </label>
+          <select name="isDone" id="isDone">
+            <option value="true">true</option>
+            <option value="false" selected>false</option>
+          </select>
+        </div>
+
+        <button id="submit">Submit</button>
+      </form>
+    </div>
+
+    <!-- search -->
+    <div class="search">
+      <div>
+        <label for="search">Search : </label>
+        <input type="search" id="search" />
+      </div>
+      <div>
+        <label for="priority-label">Priority :</label>
+        <select name="priority" id="priority-label">
+          <option value="0" selected>All</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- display area -->
+    <div id="display"></div>
+
+    <!-- Popup form for Edit starts here -->
+    <div class="form-container2">
+      <form id="form2">
+        <div>
+          <input type="text" id="title2" placeholder="title" />
+        </div>
+        <div>
+          <input type="text" id="description2" placeholder="description" />
+        </div>
+        <div>
+          <label for="priority2">Priority : </label>
+          <select name="priority2" id="priority2">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="isDone2">isDone : </label>
+          <select name="isDone2" id="isDone2">
+            <option value="true">true</option>
+            <option value="false">false</option>
+          </select>
+        </div>
+        <div>
+          <h4 id="last-updated"></h4>
+        </div>
+        <div class="buttons">
+          <button id="update">Update</button>
+          <button id="cancel">Cancel</button>
+        </div>
+      </form>
+    </div>
+    <!-- Popup form for Edit ends here -->
+
+    <!-- PopUp for Input validation -->
+    <div class="overlay" id="overlay"></div>
+    <div class="popup" id="popup">
+      <p>Input is invalid !</p>
+      <button id="btn-popup">Ok</button>
+    </div>
+
+    <div id="delete-container">
+      <h3>Are sure to delete ?</h3>
+      <div class="buttons">
+        <button id="delete">Delete</button>
+        <button id="keep">Keep</button>
+      </div>
+    </div>
+  </body>
+</html>

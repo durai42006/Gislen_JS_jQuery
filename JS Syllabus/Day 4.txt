@@ -1,0 +1,4 @@
+LocalStorage
+SessionStorage
+Cookies
+Jquery

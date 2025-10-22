@@ -1,0 +1,76 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Learn JavaScript",
+      "description": "Complete ES6 exercises",
+      "priority": "2",
+      "createdDate": "2025-08-01T10:00:00.000Z",
+      "isDone": "true",
+      "updatedDate": "Aug 07, 2025"
+    },
+    {
+      "id": "2",
+      "title": "Build Portfolio",
+      "description": "Add projects and host on GitHub Pages",
+      "priority": "4",
+      "createdDate": "2025-08-02T09:30:00.000Z",
+      "isDone": "true",
+      "updatedDate": "2025-08-02T09:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Duraimurugan",
+      "description": "Add projects and host on GitHub Pages",
+      "priority": "2",
+      "createdDate": "Tue, 05 Aug 2025 15:01:35 GMT",
+      "isDone": "false",
+      "updatedDate": "false"
+    },
+    {
+      "id": "0ca9",
+      "title": "Write Sql query",
+      "description": "Use Hospital management and Student management",
+      "priority": "5",
+      "isDone": "true",
+      "createdDate": "Wed, 06 Aug 2025 10:18:12 GMT",
+      "updatedDate": "Aug 06, 2025"
+    },
+    {
+      "id": "309c",
+      "title": "Write C# code",
+      "description": "Use Student management System",
+      "priority": "5",
+      "isDone": "false",
+      "createdDate": "Wed, 06 Aug 2025 10:19:09 GMT",
+      "updatedDate": "Wed, 06 Aug 2025 10:19:09 GMT"
+    },
+    {
+      "id": "a6ef",
+      "title": "Practice E-commerce",
+      "description": "Only use Jquery",
+      "priority": "2",
+      "isDone": "false",
+      "createdDate": "Aug 06, 2025",
+      "updatedDate": "Aug 06, 2025"
+    },
+    {
+      "id": "eed8",
+      "title": "Checking",
+      "description": "Worked",
+      "priority": "3",
+      "isDone": "false",
+      "createdDate": "Aug 07, 2025",
+      "updatedDate": "Aug 07, 2025"
+    },
+    {
+      "id": "47e5",
+      "title": "Inut is valid now go on",
+      "description": "worked",
+      "priority": "2",
+      "isDone": "true",
+      "createdDate": "Aug 07, 2025",
+      "updatedDate": "Aug 07, 2025"
+    }
+  ]
+}
